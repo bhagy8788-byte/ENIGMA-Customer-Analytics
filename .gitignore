@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Private datasets
+datasets/
+*.csv
+*.xlsx
+
+# Generated outputs
+outputs/
+
+# Backup files
+app_backup.py
+website_backup/
+*.bak
+
+# Windows
+desktop.ini
+
+# Secrets
+.env
+*.key
